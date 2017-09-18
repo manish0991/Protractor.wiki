@@ -19,6 +19,8 @@ Use a "Scenario Outline with Examples"
     `| start | eat | left |`
     `|  12   |  5  |  7   |`
     `|  20   |  5  |  15  |`
+***
+
 Reference : https://github.com/cucumber/cucumber/wiki/Gherkin
 
 You can also use a normal "scenario"
